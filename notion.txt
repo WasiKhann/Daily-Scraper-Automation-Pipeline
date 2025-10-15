@@ -1,0 +1,12 @@
+First snippet line 1
+line 2
+..
+add new point
+..
+Second snippet content
+..
+Duplicate snippet content
+..
+Duplicate snippet content
+..
+Third snippet
